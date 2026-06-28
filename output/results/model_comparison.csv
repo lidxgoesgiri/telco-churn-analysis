@@ -1,0 +1,3 @@
+Model,Accuracy_Train,Accuracy_Test,Precision_Train,Precision_Test,Recall_Train,Recall_Test,F1_Train,F1_Test,CV_F1_mean,CV_F1_std
+Logistic Regression,0.8031,0.763,0.7832,0.5386,0.8381,0.746,0.8098,0.6256,0.8077,0.0097
+Naive Bayes,0.7484,0.6764,0.6979,0.4427,0.8758,0.8476,0.7768,0.5817,0.776,0.0083

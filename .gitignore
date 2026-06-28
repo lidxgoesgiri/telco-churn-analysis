@@ -1,0 +1,31 @@
+# ===== File laporan (JANGAN di-push) =====
+output/Laporan_Tugas_Besar_TelcoChurn.docx
+output/results/laporan_ringkasan.txt
+
+# ===== File ketentuan & tutorial/prompt (JANGAN di-push) =====
+eks.md
+laporan.md
+*.pdf
+Panduan & Rubrikasi Tugas Besar.pdf
+
+# ===== Duplikat dataset di root (versi resmi ada di data/) =====
+/WA_Fn-UseC_-Telco-Customer-Churn.csv
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== Log & cache =====
+*.log
+st.log
+.claude/
+.ipynb_checkpoints/
+
+# ===== OS =====
+Thumbs.db
+.DS_Store
+desktop.ini

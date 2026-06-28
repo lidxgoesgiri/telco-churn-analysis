@@ -1,0 +1,3 @@
+cluster,size,avg_tenure,avg_MonthlyCharges,avg_TotalCharges,Contract_props,InternetService_props,PaymentMethod_props,persona
+0,1842,59.67,88.94,5306.19,Contract_One year=0.356; Contract_Two year=0.508,InternetService_Fiber optic=0.586; InternetService_No=0.0,PaymentMethod_Credit card (automatic)=0.355; PaymentMethod_Electronic check=0.234; PaymentMethod_Mailed check=0.089,High-Value Long-Term Customer
+1,2609,29.2,36.77,1013.52,Contract_One year=0.288; Contract_Two year=0.29,InternetService_Fiber optic=0.034; InternetService_No=0.559,PaymentMethod_Credit card (automatic)=0.24; PaymentMethod_Electronic check=0.133; PaymentMethod_Mailed check=0.417,Mid-Tenure Budget User

@@ -1,0 +1,178 @@
+{
+  "best_model": "Logistic Regression",
+  "best_f1_test": 0.6256,
+  "lr_test": {
+    "accuracy": 0.763,
+    "precision": 0.5386,
+    "recall": 0.746,
+    "f1": 0.6256
+  },
+  "nb_test": {
+    "accuracy": 0.6764,
+    "precision": 0.4427,
+    "recall": 0.8476,
+    "f1": 0.5817
+  },
+  "lr_train": {
+    "accuracy": 0.8031,
+    "precision": 0.7832,
+    "recall": 0.8381,
+    "f1": 0.8098
+  },
+  "nb_train": {
+    "accuracy": 0.7484,
+    "precision": 0.6979,
+    "recall": 0.8758,
+    "f1": 0.7768
+  },
+  "lr_train_f1": 0.8098,
+  "nb_train_f1": 0.7768,
+  "lr_auc": 0.8353,
+  "nb_auc": 0.8084,
+  "cm_lr": [
+    [
+      796,
+      239
+    ],
+    [
+      95,
+      279
+    ]
+  ],
+  "cm_nb": [
+    [
+      636,
+      399
+    ],
+    [
+      57,
+      317
+    ]
+  ],
+  "report_lr": {
+    "0": {
+      "precision": 0.8933782267115601,
+      "recall": 0.7690821256038647,
+      "f1-score": 0.8265835929387332,
+      "support": 1035.0
+    },
+    "1": {
+      "precision": 0.5386100386100386,
+      "recall": 0.7459893048128342,
+      "f1-score": 0.625560538116592,
+      "support": 374.0
+    },
+    "accuracy": 0.7629524485450674,
+    "macro avg": {
+      "precision": 0.7159941326607994,
+      "recall": 0.7575357152083495,
+      "f1-score": 0.7260720655276626,
+      "support": 1409.0
+    },
+    "weighted avg": {
+      "precision": 0.7992098077264862,
+      "recall": 0.7629524485450674,
+      "f1-score": 0.7732247409135515,
+      "support": 1409.0
+    }
+  },
+  "report_nb": {
+    "0": {
+      "precision": 0.9177489177489178,
+      "recall": 0.6144927536231884,
+      "f1-score": 0.7361111111111112,
+      "support": 1035.0
+    },
+    "1": {
+      "precision": 0.44273743016759776,
+      "recall": 0.8475935828877005,
+      "f1-score": 0.581651376146789,
+      "support": 374.0
+    },
+    "accuracy": 0.6763662171753017,
+    "macro avg": {
+      "precision": 0.6802431739582577,
+      "recall": 0.7310431682554445,
+      "f1-score": 0.6588812436289501,
+      "support": 1409.0
+    },
+    "weighted avg": {
+      "precision": 0.791663540633649,
+      "recall": 0.6763662171753017,
+      "f1-score": 0.6951118627955281,
+      "support": 1409.0
+    }
+  },
+  "feat_imp": [
+    [
+      "MonthlyCharges",
+      7.4636,
+      7.4636
+    ],
+    [
+      "InternetService_Fiber optic",
+      -5.4224,
+      5.4224
+    ],
+    [
+      "PhoneService",
+      -4.0268,
+      4.0268
+    ],
+    [
+      "StreamingTV_Yes",
+      -2.3097,
+      2.3097
+    ],
+    [
+      "StreamingMovies_Yes",
+      -2.2333,
+      2.2333
+    ],
+    [
+      "OnlineSecurity_Yes",
+      -2.0009,
+      2.0009
+    ],
+    [
+      "TechSupport_Yes",
+      -1.8849,
+      1.8849
+    ],
+    [
+      "Contract_Two year",
+      -1.7406,
+      1.7406
+    ]
+  ],
+  "cv_lr_mean": 0.8077,
+  "cv_lr_std": 0.0097,
+  "cv_nb_mean": 0.776,
+  "cv_nb_std": 0.0083,
+  "clustering": {
+    "CHURN=YES": {
+      "best_k": 2,
+      "silhouette": 0.5201,
+      "personas": [
+        "Established Premium User",
+        "New Standard Subscriber"
+      ],
+      "sizes": [
+        696,
+        1896
+      ]
+    },
+    "CHURN=NO": {
+      "best_k": 2,
+      "silhouette": 0.5218,
+      "personas": [
+        "High-Value Long-Term Customer",
+        "Mid-Tenure Budget User"
+      ],
+      "sizes": [
+        1842,
+        2609
+      ]
+    }
+  }
+}
